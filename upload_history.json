@@ -2995,6 +2995,19 @@
         "instagram": null
       },
       "upload_state": "partially_uploaded"
+    },
+    {
+      "hash": "17097097fe5b1316f832c3f4a2529f4fd0fb4219923e5338d8605287c510646c",
+      "title": "Surah Aali-Imran 3:142-143 | Quran",
+      "surah_num": 3,
+      "last_ayah": 143,
+      "timestamp": "2026-12-05T03:23:59Z",
+      "results": {
+        "youtube": "Atp2RtL8pLo",
+        "facebook": "1827497451851813",
+        "instagram": "18041784851850371"
+      },
+      "upload_state": "fully_uploaded"
     }
   ]
 }
