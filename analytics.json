@@ -20140,7 +20140,13 @@
         "performance_score": null,
         "note": "Filled in later by analytics_ingest.py once the platform API has data for this video."
       },
-      "recorded_at_utc": "2026-12-15T07:32:44Z"
+      "recorded_at_utc": "2026-12-15T07:32:44Z",
+      "platform_ids": {
+        "youtube_video_id": "-6wIzitY-WM",
+        "facebook_video_id": "1682864739975949",
+        "instagram_media_id": "18054610130818219"
+      },
+      "uploaded_at_utc": "2026-12-15T07:35:17Z"
     }
   },
   "template_stats": {
