@@ -20501,6 +20501,90 @@
         "instagram_media_id": "17896138185453768"
       },
       "uploaded_at_utc": "2026-12-16T09:50:09Z"
+    },
+    "e8de4e13ed6969d8ae3fb2886b55d675850c2aed893dd48e7e13386657bc59d0": {
+      "title": "Surah Aali-Imran 3:170-171 | Quran",
+      "surah": "Aali-Imran",
+      "surah_num": 3,
+      "first_ayah": 170,
+      "last_ayah": 171,
+      "duration": 24.597251,
+      "duration_bucket": "short_25_28",
+      "video_file": "output_video.mp4",
+      "video_hash": "e8de4e13ed6969d8ae3fb2886b55d675850c2aed893dd48e7e13386657bc59d0",
+      "visual_template": "TEMPLATE_05_DESERT_NIGHT",
+      "visual_mood": "hope",
+      "visual_category": "desert",
+      "motion_styles": [
+        "static",
+        "drift_diagonal",
+        "static",
+        "drift_diagonal",
+        "drift_diagonal",
+        "pull_out",
+        "static"
+      ],
+      "transition_style": "fade",
+      "color_grade": "desert_warmth",
+      "intro_enabled": false,
+      "intro_duration": 0.0,
+      "render_width": 1440,
+      "render_height": 2560,
+      "render_resolution": "2K",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_codec": "aac",
+      "source_clips": [
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        }
+      ],
+      "source_clips_native_2k_or_better": "7/7",
+      "upload_time_utc": "2026-12-16T19:57:06Z",
+      "analytics": {
+        "youtube_video_id": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "subscribers_gained": null,
+        "average_view_duration": null,
+        "average_percentage_viewed": null,
+        "performance_score": null,
+        "note": "Filled in later by analytics_ingest.py once the platform API has data for this video."
+      },
+      "recorded_at_utc": "2026-12-16T19:57:06Z"
     }
   },
   "template_stats": {
