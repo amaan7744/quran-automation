@@ -75,16 +75,16 @@
         "views": 1036,
         "likes": 137,
         "comments": 2,
-        "age_days": 110.71761269381945,
+        "age_days": 111.69534021320602,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4331,
+        "score": 0.4453,
         "components": {
           "retention": null,
-          "pace": 0.20633944818933517,
+          "pace": 0.22339888643949965,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -199,16 +199,16 @@
         "views": 680,
         "likes": 131,
         "comments": 2,
-        "age_days": 108.66841257384259,
+        "age_days": 109.64614081880787,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3842,
+        "score": 0.3924,
         "components": {
           "retention": null,
-          "pace": 0.13793385538970068,
+          "pace": 0.14930908255458933,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -352,16 +352,16 @@
         "views": 1080,
         "likes": 106,
         "comments": 2,
-        "age_days": 108.55517294931713,
+        "age_days": 109.53290270822916,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4424,
+        "score": 0.4554,
         "components": {
           "retention": null,
-          "pace": 0.2194081925395587,
+          "pace": 0.23750915079154597,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -464,16 +464,16 @@
         "views": 1143,
         "likes": 204,
         "comments": 0,
-        "age_days": 107.76344956975696,
+        "age_days": 108.74118100327546,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4528,
+        "score": 0.4666,
         "components": {
           "retention": null,
-          "pace": 0.23393607082196302,
+          "pace": 0.25322076353405165,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -570,16 +570,16 @@
         "views": 1238,
         "likes": 162,
         "comments": 2,
-        "age_days": 107.63775629128472,
+        "age_days": 108.61548948377315,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4669,
+        "score": 0.4819,
         "components": {
           "retention": null,
-          "pace": 0.2537086196408721,
+          "pace": 0.2746230356508103,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -679,19 +679,19 @@
       },
       "uploaded_at_utc": "2026-09-02T17:16:44Z",
       "metrics": {
-        "views": 891,
+        "views": 893,
         "likes": 195,
         "comments": 2,
-        "age_days": 106.77068564402778,
+        "age_days": 107.74841945989583,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4171,
+        "score": 0.4283,
         "components": {
           "retention": null,
-          "pace": 0.1840053313910078,
+          "pace": 0.19960009964819286,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -788,16 +788,16 @@
         "views": 1259,
         "likes": 251,
         "comments": 1,
-        "age_days": 106.64000376833333,
+        "age_days": 107.61773810982639,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4717,
+        "score": 0.4871,
         "components": {
           "retention": null,
-          "pace": 0.2604430254681825,
+          "pace": 0.2818892990958581,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -894,16 +894,16 @@
         "views": 3659,
         "likes": 638,
         "comments": 2,
-        "age_days": 104.7816482198148,
+        "age_days": 105.75938297611111,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.8376,
+        "score": 0.8831,
         "components": {
           "retention": null,
-          "pace": 0.7727082584832077,
+          "pace": 0.8363961050752793,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -1000,16 +1000,16 @@
         "views": 2172,
         "likes": 381,
         "comments": 3,
-        "age_days": 103.82097793582176,
+        "age_days": 104.7987131130324,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6158,
+        "score": 0.6429,
         "components": {
           "retention": null,
-          "pace": 0.46209273526750666,
+          "pace": 0.5000673744714135,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -1106,16 +1106,16 @@
         "views": 1775,
         "likes": 240,
         "comments": 1,
-        "age_days": 103.66251835923612,
+        "age_days": 104.64025399769676,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5557,
+        "score": 0.5779,
         "components": {
           "retention": null,
-          "pace": 0.3780263818030851,
+          "pace": 0.4090743204171117,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -1218,16 +1218,16 @@
         "views": 3689,
         "likes": 680,
         "comments": 8,
-        "age_days": 102.81205636004631,
+        "age_days": 103.78979274920138,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.853,
+        "score": 0.8996,
         "components": {
           "retention": null,
-          "pace": 0.7941370265892417,
+          "pace": 0.8594561685857569,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -1312,16 +1312,16 @@
         "views": 2164,
         "likes": 373,
         "comments": 0,
-        "age_days": 102.66232368521992,
+        "age_days": 103.64006040042824,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6183,
+        "score": 0.6456,
         "components": {
           "retention": null,
-          "pace": 0.46563707795323006,
+          "pace": 0.5038563431927163,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -1418,16 +1418,16 @@
         "views": 1668,
         "likes": 320,
         "comments": 0,
-        "age_days": 101.72528739300925,
+        "age_days": 102.70302490741898,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5443,
+        "score": 0.5655,
         "components": {
           "retention": null,
-          "pace": 0.3620028127910452,
+          "pace": 0.3916640186413683,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -1524,16 +1524,16 @@
         "views": 2050,
         "likes": 401,
         "comments": 3,
-        "age_days": 101.61194340607639,
+        "age_days": 102.58968198056712,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.604,
+        "score": 0.6301,
         "components": {
           "retention": null,
-          "pace": 0.445635260356706,
+          "pace": 0.4821625353735021,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -1666,16 +1666,16 @@
         "views": 1489,
         "likes": 318,
         "comments": 1,
-        "age_days": 100.62400575046296,
+        "age_days": 101.60174343993056,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.519,
+        "score": 0.5381,
         "components": {
           "retention": null,
-          "pace": 0.326638027571918,
+          "pace": 0.35335995696633843,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -1784,16 +1784,16 @@
         "views": 1933,
         "likes": 365,
         "comments": 1,
-        "age_days": 99.76669193371526,
+        "age_days": 100.74442989858797,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5914,
+        "score": 0.6164,
         "components": {
           "retention": null,
-          "pace": 0.42794766985062077,
+          "pace": 0.4629407787078688,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -1890,16 +1890,16 @@
         "views": 2020,
         "likes": 475,
         "comments": 0,
-        "age_days": 99.64151929827547,
+        "age_days": 100.61925767849537,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6056,
+        "score": 0.6318,
         "components": {
           "retention": null,
-          "pace": 0.4478348430543917,
+          "pace": 0.4844531697503732,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -2002,16 +2002,16 @@
         "views": 4000,
         "likes": 1007,
         "comments": 1,
-        "age_days": 98.77386975252315,
+        "age_days": 99.7516085635764,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.9264,
+        "score": 0.9789,
         "components": {
           "retention": null,
-          "pace": 0.8970107591866333,
+          "pace": 0.9704705311321977,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -2168,16 +2168,16 @@
         "views": 1255,
         "likes": 262,
         "comments": 2,
-        "age_days": 98.62898651004629,
+        "age_days": 99.60672587484953,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4863,
+        "score": 0.5027,
         "components": {
           "retention": null,
-          "pace": 0.28083305504200434,
+          "pace": 0.3037442727070657,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -2268,16 +2268,16 @@
         "views": 1260,
         "likes": 226,
         "comments": 2,
-        "age_days": 97.77651067967594,
+        "age_days": 98.7542504273148,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4889,
+        "score": 0.5054,
         "components": {
           "retention": null,
-          "pace": 0.2844210478131021,
+          "pace": 0.30759938269125164,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -2380,16 +2380,16 @@
         "views": 2300,
         "likes": 310,
         "comments": 1,
-        "age_days": 97.63824791293982,
+        "age_days": 98.61598777050926,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6576,
+        "score": 0.688,
         "components": {
           "retention": null,
-          "pace": 0.520658366640374,
+          "pace": 0.5631404627704215,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -2489,19 +2489,19 @@
       },
       "uploaded_at_utc": "2026-09-12T16:20:30Z",
       "metrics": {
-        "views": 1471,
+        "views": 1473,
         "likes": 348,
         "comments": 2,
-        "age_days": 96.80967256481482,
+        "age_days": 97.78741297106481,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5253,
+        "score": 0.5452,
         "components": {
           "retention": null,
-          "pace": 0.3354850184061931,
+          "pace": 0.36329124976429417,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -2628,16 +2628,16 @@
         "views": 101,
         "likes": 19,
         "comments": 2,
-        "age_days": 95.7735625695139,
+        "age_days": 96.75130326600694,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3023,
+        "score": 0.3037,
         "components": {
           "retention": null,
-          "pace": 0.023240957250954555,
+          "pace": 0.025126814784986087,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -2740,16 +2740,16 @@
         "views": 1135,
         "likes": 321,
         "comments": 1,
-        "age_days": 94.71255800861111,
+        "age_days": 95.69029811090277,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4746,
+        "score": 0.49,
         "components": {
           "retention": null,
-          "pace": 0.2644801822304993,
+          "pace": 0.28593943377101333,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -2864,16 +2864,16 @@
         "views": 312,
         "likes": 42,
         "comments": 0,
-        "age_days": 94.59706140206019,
+        "age_days": 95.57480212621527,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3376,
+        "score": 0.3419,
         "components": {
           "retention": null,
-          "pace": 0.07270954728221934,
+          "pace": 0.07860139359187225,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -2979,19 +2979,19 @@
       },
       "uploaded_at_utc": "2026-09-15T17:51:31Z",
       "metrics": {
-        "views": 1248,
+        "views": 1250,
         "likes": 233,
         "comments": 1,
-        "age_days": 93.74644945868056,
+        "age_days": 94.72419011203704,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4956,
+        "score": 0.513,
         "components": {
           "retention": null,
-          "pace": 0.29386643807129414,
+          "pace": 0.31819011220710036,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -3064,16 +3064,16 @@
         "views": 314,
         "likes": 43,
         "comments": 0,
-        "age_days": 93.62799018732639,
+        "age_days": 94.60573075768518,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3385,
+        "score": 0.3428,
         "components": {
           "retention": null,
-          "pace": 0.07393526632783443,
+          "pace": 0.07991787103590482,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -3200,16 +3200,16 @@
         "views": 920,
         "likes": 144,
         "comments": 0,
-        "age_days": 92.74359305158565,
+        "age_days": 93.72133408388889,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4421,
+        "score": 0.4547,
         "components": {
           "retention": null,
-          "pace": 0.21888156977014006,
+          "pace": 0.23658504696339389,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -3341,16 +3341,16 @@
         "views": 1135,
         "likes": 165,
         "comments": 0,
-        "age_days": 92.6175407344213,
+        "age_days": 93.5952821756713,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4789,
+        "score": 0.4945,
         "components": {
           "retention": null,
-          "pace": 0.27048787924019974,
+          "pace": 0.2923681015853595,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -3459,16 +3459,16 @@
         "views": 721,
         "likes": 129,
         "comments": 0,
-        "age_days": 91.74846760445602,
+        "age_days": 92.72620947155093,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4095,
+        "score": 0.4195,
         "components": {
           "retention": null,
-          "pace": 0.17335532988728308,
+          "pace": 0.1873518702944952,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -3600,16 +3600,16 @@
         "views": 88,
         "likes": 20,
         "comments": 0,
-        "age_days": 91.61245004466436,
+        "age_days": 92.59019225010417,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3008,
+        "score": 0.3021,
         "components": {
           "retention": null,
-          "pace": 0.021170867958249052,
+          "pace": 0.022878295666899643,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -3742,16 +3742,16 @@
         "views": 234,
         "likes": 40,
         "comments": 0,
-        "age_days": 90.76959218168982,
+        "age_days": 91.74733470903935,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3263,
+        "score": 0.3296,
         "components": {
           "retention": null,
-          "pace": 0.05683020002976948,
+          "pace": 0.061408498647004386,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -3901,16 +3901,16 @@
         "views": 1132,
         "likes": 140,
         "comments": 0,
-        "age_days": 90.63761388662037,
+        "age_days": 91.6153573957639,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4826,
+        "score": 0.4985,
         "components": {
           "retention": null,
-          "pace": 0.27568384905210436,
+          "pace": 0.2979174806572852,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -4019,16 +4019,16 @@
         "views": 1092,
         "likes": 182,
         "comments": 0,
-        "age_days": 90.48845969839121,
+        "age_days": 91.46620377385416,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.476,
+        "score": 0.4913,
         "components": {
           "retention": null,
-          "pace": 0.26637070030072535,
+          "pace": 0.28784724300336234,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -4155,16 +4155,16 @@
         "views": 969,
         "likes": 156,
         "comments": 0,
-        "age_days": 89.72583424402778,
+        "age_days": 90.70357750246528,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.456,
+        "score": 0.4697,
         "components": {
           "retention": null,
-          "pace": 0.23834067611434467,
+          "pace": 0.25753086375329565,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -4264,19 +4264,19 @@
       },
       "uploaded_at_utc": "2026-09-19T23:55:48Z",
       "metrics": {
-        "views": 621,
+        "views": 622,
         "likes": 101,
         "comments": 1,
-        "age_days": 89.49348660349537,
+        "age_days": 90.47122991606481,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.395,
+        "score": 0.404,
         "components": {
           "retention": null,
-          "pace": 0.15306558928258962,
+          "pace": 0.16564536966215745,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -4379,16 +4379,16 @@
         "views": 1589,
         "likes": 318,
         "comments": 0,
-        "age_days": 88.8982688927662,
+        "age_days": 89.87601123491898,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5678,
+        "score": 0.5905,
         "components": {
           "retention": null,
-          "pace": 0.3948568824542875,
+          "pace": 0.4266355689106428,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -4491,16 +4491,16 @@
         "views": 953,
         "likes": 189,
         "comments": 0,
-        "age_days": 88.49701982121528,
+        "age_days": 89.47476243099537,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4555,
+        "score": 0.4691,
         "components": {
           "retention": null,
-          "pace": 0.23767148526897006,
+          "pace": 0.2567695109046995,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -4621,16 +4621,16 @@
         "views": 1316,
         "likes": 203,
         "comments": 1,
-        "age_days": 87.80019266707176,
+        "age_days": 88.77793503020833,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5221,
+        "score": 0.5411,
         "components": {
           "retention": null,
-          "pace": 0.3309956810535015,
+          "pace": 0.35757666813116407,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -4751,16 +4751,16 @@
         "views": 1346,
         "likes": 233,
         "comments": 0,
-        "age_days": 86.87320325337963,
+        "age_days": 87.85094578373842,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5301,
+        "score": 0.5497,
         "components": {
           "retention": null,
-          "pace": 0.3421841744147548,
+          "pace": 0.36962237498343997,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -4869,16 +4869,16 @@
         "views": 707,
         "likes": 100,
         "comments": 0,
-        "age_days": 86.48576333069444,
+        "age_days": 87.4635057324537,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4146,
+        "score": 0.4249,
         "components": {
           "retention": null,
-          "pace": 0.18037055908449484,
+          "pace": 0.19481031111523087,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -5016,16 +5016,16 @@
         "views": 1328,
         "likes": 142,
         "comments": 2,
-        "age_days": 85.86287077928242,
+        "age_days": 86.840613641875,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5297,
+        "score": 0.5492,
         "components": {
           "retention": null,
-          "pace": 0.34159176574001743,
+          "pace": 0.36893461288609886,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -5152,16 +5152,16 @@
         "views": 1162,
         "likes": 199,
         "comments": 0,
-        "age_days": 85.47895971053241,
+        "age_days": 86.45670314748843,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5001,
+        "score": 0.5173,
         "components": {
           "retention": null,
-          "pace": 0.3001679901525996,
+          "pace": 0.32417312261990255,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -5276,16 +5276,16 @@
         "views": 783,
         "likes": 115,
         "comments": 0,
-        "age_days": 84.45980656907408,
+        "age_days": 85.4375493768287,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4319,
+        "score": 0.4435,
         "components": {
           "retention": null,
-          "pace": 0.2045926980621537,
+          "pace": 0.2209152430106031,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -5435,16 +5435,16 @@
         "views": 250,
         "likes": 43,
         "comments": 0,
-        "age_days": 83.84924335341435,
+        "age_days": 84.82698349349538,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3327,
+        "score": 0.3364,
         "components": {
           "retention": null,
-          "pace": 0.06574531353297368,
+          "pace": 0.07098034344610112,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -5547,16 +5547,16 @@
         "views": 998,
         "likes": 150,
         "comments": 1,
-        "age_days": 83.47258920800925,
+        "age_days": 84.45032963842593,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4743,
+        "score": 0.4893,
         "components": {
           "retention": null,
-          "pace": 0.2639531669458506,
+          "pace": 0.28498102675780623,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -5665,16 +5665,16 @@
         "views": 1360,
         "likes": 244,
         "comments": 1,
-        "age_days": 82.88852787508102,
+        "age_days": 83.8662681771412,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5446,
+        "score": 0.5652,
         "components": {
           "retention": null,
-          "pace": 0.3624503824423904,
+          "pace": 0.39131023417516353,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -5759,16 +5759,16 @@
         "views": 919,
         "likes": 190,
         "comments": 1,
-        "age_days": 82.48634145868056,
+        "age_days": 83.46408174436343,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4614,
+        "score": 0.4754,
         "components": {
           "retention": null,
-          "pace": 0.24594973340488394,
+          "pace": 0.26550503656620905,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -5912,16 +5912,16 @@
         "views": 3057,
         "likes": 397,
         "comments": 5,
-        "age_days": 81.84785850472223,
+        "age_days": 82.8255992487963,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.8767,
+        "score": 0.9238,
         "components": {
           "retention": null,
-          "pace": 0.8274015586654355,
+          "pace": 0.8933328248566326,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -6018,16 +6018,16 @@
         "views": 1385,
         "likes": 190,
         "comments": 0,
-        "age_days": 81.48220012561343,
+        "age_days": 82.4599406391088,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.554,
+        "score": 0.5753,
         "components": {
           "retention": null,
-          "pace": 0.37555194886073534,
+          "pace": 0.4053776204261043,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -6153,16 +6153,16 @@
         "views": 3867,
         "likes": 657,
         "comments": 3,
-        "age_days": 80.72899489032407,
+        "age_days": 81.706736120625,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.0448,
+        "score": 1.1052,
         "components": {
           "retention": null,
-          "pace": 1.0627219324590658,
+          "pace": 1.1473381541803482,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -6259,16 +6259,16 @@
         "views": 1161,
         "likes": 204,
         "comments": 1,
-        "age_days": 79.799598710625,
+        "age_days": 80.77733908751156,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5153,
+        "score": 0.5334,
         "components": {
           "retention": null,
-          "pace": 0.3213805108177478,
+          "pace": 0.3468107051764868,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -6377,16 +6377,16 @@
         "views": 672,
         "likes": 182,
         "comments": 0,
-        "age_days": 79.44475095310185,
+        "age_days": 80.42249081624999,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4191,
+        "score": 0.4296,
         "components": {
           "retention": null,
-          "pace": 0.18670353982503324,
+          "pace": 0.20145458571944724,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -6507,16 +6507,16 @@
         "views": 72,
         "likes": 11,
         "comments": 0,
-        "age_days": 78.80105970363425,
+        "age_days": 79.77879965146991,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3001,
+        "score": 0.3012,
         "components": {
           "retention": null,
-          "pace": 0.020147530903444587,
+          "pace": 0.02173563187280833,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -6666,16 +6666,16 @@
         "views": 1512,
         "likes": 158,
         "comments": 1,
-        "age_days": 78.43695181481482,
+        "age_days": 79.4146924917361,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5901,
+        "score": 0.6141,
         "components": {
           "retention": null,
-          "pace": 0.42609532502276626,
+          "pace": 0.459737759558983,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -6808,16 +6808,16 @@
         "views": 1056,
         "likes": 180,
         "comments": 0,
-        "age_days": 77.7719765664236,
+        "age_days": 78.74971697126158,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4999,
+        "score": 0.5168,
         "components": {
           "retention": null,
-          "pace": 0.2999181940845715,
+          "pace": 0.32354702241424527,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -6920,16 +6920,16 @@
         "views": 1555,
         "likes": 298,
         "comments": 2,
-        "age_days": 77.43657238981481,
+        "age_days": 78.41431305906251,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6028,
+        "score": 0.6278,
         "components": {
           "retention": null,
-          "pace": 0.44394617183236607,
+          "pace": 0.4789265969446208,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -7041,19 +7041,19 @@
       },
       "uploaded_at_utc": "2026-10-02T16:44:27Z",
       "metrics": {
-        "views": 1412,
+        "views": 1414,
         "likes": 207,
         "comments": 3,
-        "age_days": 76.79302004409722,
+        "age_days": 77.77076195793983,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.576,
+        "score": 0.5993,
         "components": {
           "retention": null,
-          "pace": 0.40642122597556635,
+          "pace": 0.43901353536828264,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -7138,16 +7138,16 @@
         "views": 1938,
         "likes": 526,
         "comments": 0,
-        "age_days": 76.45181733054397,
+        "age_days": 77.4295598415625,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6863,
+        "score": 0.7178,
         "components": {
           "retention": null,
-          "pace": 0.5608463581275251,
+          "pace": 0.6049705031328996,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -7279,16 +7279,16 @@
         "views": 1174,
         "likes": 145,
         "comments": 0,
-        "age_days": 75.86926042028935,
+        "age_days": 76.84700311581018,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5299,
+        "score": 0.5491,
         "components": {
           "retention": null,
-          "pace": 0.34192485879231416,
+          "pace": 0.368755719190231,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -7397,16 +7397,16 @@
         "views": 1236,
         "likes": 221,
         "comments": 1,
-        "age_days": 75.4743312883912,
+        "age_days": 76.45206212075232,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5442,
+        "score": 0.5645,
         "components": {
           "retention": null,
-          "pace": 0.3619188549728609,
+          "pace": 0.39029650653993125,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -7527,16 +7527,16 @@
         "views": 1266,
         "likes": 166,
         "comments": 1,
-        "age_days": 74.84831435824074,
+        "age_days": 75.82604490959491,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5527,
+        "score": 0.5737,
         "components": {
           "retention": null,
-          "pace": 0.37383914886315806,
+          "pace": 0.4031129826404436,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -7638,16 +7638,16 @@
         "views": 1154,
         "likes": 250,
         "comments": 3,
-        "age_days": 74.46943799599538,
+        "age_days": 75.44716888605323,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5303,
+        "score": 0.5495,
         "components": {
           "retention": null,
-          "pace": 0.34244602881641006,
+          "pace": 0.3692328609328022,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -7750,16 +7750,16 @@
         "views": 878,
         "likes": 197,
         "comments": 1,
-        "age_days": 73.68336264697916,
+        "age_days": 74.66109434230324,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4737,
+        "score": 0.4884,
         "components": {
           "retention": null,
-          "pace": 0.263205761306153,
+          "pace": 0.28374569312862263,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -7880,16 +7880,16 @@
         "views": 1632,
         "likes": 300,
         "comments": 3,
-        "age_days": 73.39807419991898,
+        "age_days": 74.37580651905093,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.637,
+        "score": 0.6644,
         "components": {
           "retention": null,
-          "pace": 0.4918233969704303,
+          "pace": 0.5302293318647443,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -7992,16 +7992,16 @@
         "views": 599,
         "likes": 187,
         "comments": 0,
-        "age_days": 72.79202199877315,
+        "age_days": 73.76975454912036,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4155,
+        "score": 0.4256,
         "components": {
           "retention": null,
-          "pace": 0.18168863219385492,
+          "pace": 0.19582945540313645,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -8104,16 +8104,16 @@
         "views": 644,
         "likes": 142,
         "comments": 0,
-        "age_days": 72.43782150042824,
+        "age_days": 73.41555433190972,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4259,
+        "score": 0.4368,
         "components": {
           "retention": null,
-          "pace": 0.19631293504364955,
+          "pace": 0.21158008796400687,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -8204,16 +8204,16 @@
         "views": 1160,
         "likes": 158,
         "comments": 0,
-        "age_days": 71.7618502091551,
+        "age_days": 72.73958324912037,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5409,
+        "score": 0.5608,
         "components": {
           "retention": null,
-          "pace": 0.357286799972712,
+          "pace": 0.3850525022954562,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -8340,16 +8340,16 @@
         "views": 1014,
         "likes": 128,
         "comments": 0,
-        "age_days": 71.42196685302083,
+        "age_days": 72.3997005697338,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5098,
+        "score": 0.5272,
         "components": {
           "retention": null,
-          "pace": 0.31373165470014974,
+          "pace": 0.3380850933291008,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -8464,16 +8464,16 @@
         "views": 1508,
         "likes": 266,
         "comments": 1,
-        "age_days": 70.76031261306713,
+        "age_days": 71.73804691438657,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6224,
+        "score": 0.6485,
         "components": {
           "retention": null,
-          "pace": 0.4713951574834423,
+          "pace": 0.5079575251427914,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -8575,16 +8575,16 @@
         "views": 1346,
         "likes": 162,
         "comments": 1,
-        "age_days": 70.4184963362037,
+        "age_days": 71.39623083038194,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5876,
+        "score": 0.611,
         "components": {
           "retention": null,
-          "pace": 0.42269043178845,
+          "pace": 0.4554363565693136,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -8687,16 +8687,16 @@
         "views": 1206,
         "likes": 141,
         "comments": 0,
-        "age_days": 69.78067337467593,
+        "age_days": 70.75840854649306,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5586,
+        "score": 0.5798,
         "components": {
           "retention": null,
-          "pace": 0.38210813628525775,
+          "pace": 0.41165206860506554,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -8930,7 +8930,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "age_days": 68.42133404732638,
+        "age_days": 69.39906940226852,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -9047,18 +9047,18 @@
       "uploaded_at_utc": "2026-10-11T16:20:15Z",
       "metrics": {
         "views": 2353,
-        "likes": 575,
+        "likes": 574,
         "comments": 2,
-        "age_days": 67.81028176806713,
+        "age_days": 68.78801735418982,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.835,
+        "score": 0.8773,
         "components": {
           "retention": null,
-          "pace": 0.7689895250687249,
+          "pace": 0.8282490533385274,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -9155,16 +9155,16 @@
         "views": 1226,
         "likes": 213,
         "comments": 1,
-        "age_days": 67.44973955854167,
+        "age_days": 68.42747524678241,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5728,
+        "score": 0.5949,
         "components": {
           "retention": null,
-          "pace": 0.4019570181947292,
+          "pace": 0.43283396277540187,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -9267,16 +9267,16 @@
         "views": 1150,
         "likes": 155,
         "comments": 0,
-        "age_days": 66.66185915282408,
+        "age_days": 67.63959468824075,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5582,
+        "score": 0.5791,
         "components": {
           "retention": null,
-          "pace": 0.3814626396335425,
+          "pace": 0.4106928561273334,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -9415,16 +9415,16 @@
         "views": 2397,
         "likes": 435,
         "comments": 2,
-        "age_days": 65.75475359663194,
+        "age_days": 66.73248943767362,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.863,
+        "score": 0.9072,
         "components": {
           "retention": null,
-          "pace": 0.808158734112674,
+          "pace": 0.8700676930538357,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -9527,16 +9527,16 @@
         "views": 1553,
         "likes": 257,
         "comments": 1,
-        "age_days": 65.45367813311343,
+        "age_days": 66.43141492519676,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6608,
+        "score": 0.6895,
         "components": {
           "retention": null,
-          "pace": 0.5251573047173301,
+          "pace": 0.5652836674917033,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -9651,16 +9651,16 @@
         "views": 1558,
         "likes": 285,
         "comments": 1,
-        "age_days": 64.85698913471064,
+        "age_days": 65.83472652371528,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6655,
+        "score": 0.6945,
         "components": {
           "retention": null,
-          "pace": 0.5317415758119785,
+          "pace": 0.5722960160201137,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -9792,16 +9792,16 @@
         "views": 1302,
         "likes": 170,
         "comments": 0,
-        "age_days": 64.47410804326388,
+        "age_days": 65.4518459164699,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6049,
+        "score": 0.6292,
         "components": {
           "retention": null,
-          "pace": 0.44680267503687954,
+          "pace": 0.480820522699309,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -9927,16 +9927,16 @@
         "views": 1268,
         "likes": 222,
         "comments": 0,
-        "age_days": 63.86541688055556,
+        "age_days": 64.84315526833333,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5995,
+        "score": 0.6233,
         "components": {
           "retention": null,
-          "pace": 0.4392806119111733,
+          "pace": 0.47265762059706445,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -10033,16 +10033,16 @@
         "views": 1347,
         "likes": 182,
         "comments": 0,
-        "age_days": 63.48509388320602,
+        "age_days": 64.46283283232638,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6211,
+        "score": 0.6466,
         "components": {
           "retention": null,
-          "pace": 0.469549041729478,
+          "pace": 0.5051873192943243,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -10145,16 +10145,16 @@
         "views": 1875,
         "likes": 332,
         "comments": 0,
-        "age_days": 62.87400675197917,
+        "age_days": 63.85174608483796,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.7577,
+        "score": 0.7935,
         "components": {
           "retention": null,
-          "pace": 0.660742057154915,
+          "pace": 0.7108440962476723,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -10263,16 +10263,16 @@
         "views": 1322,
         "likes": 172,
         "comments": 2,
-        "age_days": 62.48009568420139,
+        "age_days": 63.457835437141206,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6202,
+        "score": 0.6455,
         "components": {
           "retention": null,
-          "pace": 0.4682933160368086,
+          "pace": 0.5037149971741623,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -10399,16 +10399,16 @@
         "views": 1165,
         "likes": 208,
         "comments": 0,
-        "age_days": 61.91595309269676,
+        "age_days": 62.893693604293986,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5831,
+        "score": 0.6055,
         "components": {
           "retention": null,
-          "pace": 0.41632804392238076,
+          "pace": 0.4477472631966529,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -10511,16 +10511,16 @@
         "views": 1189,
         "likes": 131,
         "comments": 0,
-        "age_days": 61.49984285508101,
+        "age_days": 62.47758396188657,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5913,
+        "score": 0.6143,
         "components": {
           "retention": null,
-          "pace": 0.4278263504105586,
+          "pace": 0.4600677263962919,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -10626,19 +10626,19 @@
       },
       "uploaded_at_utc": "2026-10-18T13:59:35Z",
       "metrics": {
-        "views": 1576,
+        "views": 1578,
         "likes": 316,
         "comments": 1,
-        "age_days": 60.90749439519676,
+        "age_days": 61.88523572106482,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6951,
+        "score": 0.7265,
         "components": {
           "retention": null,
-          "pace": 0.573114793096107,
+          "pace": 0.6170310281920516,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -10741,16 +10741,16 @@
         "views": 1375,
         "likes": 208,
         "comments": 1,
-        "age_days": 60.49140817248843,
+        "age_days": 61.4691491078125,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6452,
+        "score": 0.6722,
         "components": {
           "retention": null,
-          "pace": 0.5032776613804821,
+          "pace": 0.5410799613327816,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -10865,16 +10865,16 @@
         "views": 1512,
         "likes": 257,
         "comments": 1,
-        "age_days": 59.77753165878472,
+        "age_days": 60.755273232754625,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6859,
+        "score": 0.7159,
         "components": {
           "retention": null,
-          "pace": 0.5602508528637232,
+          "pace": 0.6022329919229844,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -10989,16 +10989,16 @@
         "views": 1296,
         "likes": 184,
         "comments": 1,
-        "age_days": 59.45024094178241,
+        "age_days": 60.427983014768515,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6305,
+        "score": 0.6563,
         "components": {
           "retention": null,
-          "pace": 0.4826610117723291,
+          "pace": 0.5187675915356347,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -11131,16 +11131,16 @@
         "views": 1416,
         "likes": 236,
         "comments": 1,
-        "age_days": 58.86450114443287,
+        "age_days": 59.84224350884259,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6663,
+        "score": 0.6947,
         "components": {
           "retention": null,
-          "pace": 0.5327854324727165,
+          "pace": 0.5725619998851043,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -11237,16 +11237,16 @@
         "views": 1218,
         "likes": 151,
         "comments": 1,
-        "age_days": 58.47267356100695,
+        "age_days": 59.45041612325232,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6151,
+        "score": 0.6397,
         "components": {
           "retention": null,
-          "pace": 0.46118348003540977,
+          "pace": 0.4955465966179712,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -11349,16 +11349,16 @@
         "views": 1388,
         "likes": 234,
         "comments": 0,
-        "age_days": 57.863229887789345,
+        "age_days": 58.840973023726846,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6652,
+        "score": 0.6935,
         "components": {
           "retention": null,
-          "pace": 0.5313364286081943,
+          "pace": 0.5708447986610536,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -11449,16 +11449,16 @@
         "views": 1212,
         "likes": 115,
         "comments": 1,
-        "age_days": 57.472686874861104,
+        "age_days": 58.450430215879635,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6193,
+        "score": 0.644,
         "components": {
           "retention": null,
-          "pace": 0.4669602365352647,
+          "pace": 0.5016129765780848,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -11579,16 +11579,16 @@
         "views": 1577,
         "likes": 263,
         "comments": 1,
-        "age_days": 56.85875262039352,
+        "age_days": 57.83649655055555,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.7248,
+        "score": 0.7573,
         "components": {
           "retention": null,
-          "pace": 0.6147230324654872,
+          "pace": 0.6602621164574763,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -11697,16 +11697,16 @@
         "views": 1289,
         "likes": 148,
         "comments": 1,
-        "age_days": 56.453429391770825,
+        "age_days": 57.43117380961806,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.647,
+        "score": 0.6737,
         "components": {
           "retention": null,
-          "pace": 0.5057684365866607,
+          "pace": 0.5431474047354804,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -11791,16 +11791,16 @@
         "views": 1229,
         "likes": 268,
         "comments": 0,
-        "age_days": 55.87166019840278,
+        "age_days": 56.84940409055555,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6337,
+        "score": 0.6594,
         "components": {
           "retention": null,
-          "pace": 0.48721918954212834,
+          "pace": 0.5231314026530074,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -11950,16 +11950,16 @@
         "views": 1286,
         "likes": 149,
         "comments": 0,
-        "age_days": 54.90119823762732,
+        "age_days": 55.87894224440972,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6564,
+        "score": 0.6836,
         "components": {
           "retention": null,
-          "pace": 0.5189540378490328,
+          "pace": 0.557043661687746,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -12080,16 +12080,16 @@
         "views": 1176,
         "likes": 152,
         "comments": 2,
-        "age_days": 54.488664407870374,
+        "age_days": 55.466408779340284,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6272,
+        "score": 0.6522,
         "components": {
           "retention": null,
-          "pace": 0.4780670015127425,
+          "pace": 0.5130801433163027,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -12209,16 +12209,16 @@
         "views": 1075,
         "likes": 106,
         "comments": 2,
-        "age_days": 53.88902490622685,
+        "age_days": 54.866768871365736,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6013,
+        "score": 0.6243,
         "components": {
           "retention": null,
-          "pace": 0.4417982015798946,
+          "pace": 0.4740558588895638,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -12332,16 +12332,16 @@
         "views": 562,
         "likes": 131,
         "comments": 1,
-        "age_days": 51.82286844087963,
+        "age_days": 52.8006127653125,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4571,
+        "score": 0.4694,
         "components": {
           "retention": null,
-          "pace": 0.23989701080685713,
+          "pace": 0.2572097269692073,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -12438,16 +12438,16 @@
         "views": 1156,
         "likes": 175,
         "comments": 0,
-        "age_days": 50.79700122341435,
+        "age_days": 51.774745916597226,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6459,
+        "score": 0.6718,
         "components": {
           "retention": null,
-          "pace": 0.5042338648282289,
+          "pace": 0.540478410008704,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -12538,16 +12538,16 @@
         "views": 472,
         "likes": 92,
         "comments": 1,
-        "age_days": 50.42747746967593,
+        "age_days": 51.40522167707176,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4336,
+        "score": 0.4442,
         "components": {
           "retention": null,
-          "pace": 0.20703104677028736,
+          "pace": 0.22185645807488788,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -12656,16 +12656,16 @@
         "views": 1142,
         "likes": 199,
         "comments": 1,
-        "age_days": 49.78744356684028,
+        "age_days": 50.765188239780095,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6488,
+        "score": 0.6747,
         "components": {
           "retention": null,
-          "pace": 0.5082819838976202,
+          "pace": 0.5446121573764399,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -12767,16 +12767,16 @@
         "views": 1221,
         "likes": 242,
         "comments": 1,
-        "age_days": 49.42345154550926,
+        "age_days": 50.40119646682871,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6769,
+        "score": 0.7048,
         "components": {
           "retention": null,
-          "pace": 0.5476087613840164,
+          "pace": 0.5866765076274203,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -12896,16 +12896,16 @@
         "views": 1474,
         "likes": 231,
         "comments": 1,
-        "age_days": 48.432422345937496,
+        "age_days": 49.41016762354167,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.768,
+        "score": 0.8022,
         "components": {
           "retention": null,
-          "pace": 0.6751677493951738,
+          "pace": 0.7230849304860946,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -13007,16 +13007,16 @@
         "views": 2372,
         "likes": 675,
         "comments": 6,
-        "age_days": 47.82994648630787,
+        "age_days": 48.807692325972226,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.0736,
+        "score": 1.1295,
         "components": {
           "retention": null,
-          "pace": 1.1031092987488904,
+          "pace": 1.181299156874457,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -13131,16 +13131,16 @@
         "views": 1817,
         "likes": 438,
         "comments": 2,
-        "age_days": 46.787308573958335,
+        "age_days": 47.76505462472222,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.9019,
+        "score": 0.9453,
         "components": {
           "retention": null,
-          "pace": 0.8627083229710203,
+          "pace": 0.923362575723072,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -13273,16 +13273,16 @@
         "views": 950,
         "likes": 164,
         "comments": 2,
-        "age_days": 46.43402309980324,
+        "age_days": 47.41176872471065,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6096,
+        "score": 0.6323,
         "components": {
           "retention": null,
-          "pace": 0.4534213592121652,
+          "pace": 0.4851502047004368,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -13397,16 +13397,16 @@
         "views": 1246,
         "likes": 230,
         "comments": 4,
-        "age_days": 45.6492439465625,
+        "age_days": 46.62698983023148,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.7182,
+        "score": 0.7484,
         "components": {
           "retention": null,
-          "pace": 0.6055124158342047,
+          "pace": 0.6476921017581856,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -13515,16 +13515,16 @@
         "views": 348,
         "likes": 62,
         "comments": 0,
-        "age_days": 45.35184966700231,
+        "age_days": 46.32959512976852,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.407,
+        "score": 0.4154,
         "components": {
           "retention": null,
-          "pace": 0.16979128517681116,
+          "pace": 0.18156442492351,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -13621,16 +13621,16 @@
         "views": 1247,
         "likes": 143,
         "comments": 3,
-        "age_days": 44.749975556030094,
+        "age_days": 45.727721348414356,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.7273,
+        "score": 0.7579,
         "components": {
           "retention": null,
-          "pace": 0.6182874105891831,
+          "pace": 0.6610824864963692,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -13739,16 +13739,16 @@
         "views": 419,
         "likes": 93,
         "comments": 0,
-        "age_days": 44.409617604618056,
+        "age_days": 45.387364119224536,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4349,
+        "score": 0.4452,
         "components": {
           "retention": null,
-          "pace": 0.2088400047823265,
+          "pace": 0.2232259499212708,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -13862,16 +13862,16 @@
         "views": 645,
         "likes": 109,
         "comments": 1,
-        "age_days": 43.73583371128473,
+        "age_days": 44.713580725567134,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5191,
+        "score": 0.5351,
         "components": {
           "retention": null,
-          "pace": 0.3266786218192816,
+          "pace": 0.34908143908773526,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -13980,16 +13980,16 @@
         "views": 222,
         "likes": 32,
         "comments": 1,
-        "age_days": 42.402872332245366,
+        "age_days": 43.38061900724537,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3685,
+        "score": 0.3741,
         "components": {
           "retention": null,
-          "pace": 0.1158302718993972,
+          "pace": 0.12367900222974612,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -14104,16 +14104,16 @@
         "views": 618,
         "likes": 123,
         "comments": 1,
-        "age_days": 41.76257232324074,
+        "age_days": 42.74031931697917,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5199,
+        "score": 0.5357,
         "components": {
           "retention": null,
-          "pace": 0.32781590979608743,
+          "pace": 0.349935134098079,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -14204,16 +14204,16 @@
         "views": 417,
         "likes": 77,
         "comments": 0,
-        "age_days": 41.42576838332176,
+        "age_days": 42.40351465212963,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4449,
+        "score": 0.4556,
         "components": {
           "retention": null,
-          "pace": 0.22286351777755725,
+          "pace": 0.23784800073655385,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -14331,19 +14331,19 @@
       },
       "uploaded_at_utc": "2026-11-08T01:09:05Z",
       "metrics": {
-        "views": 1874,
+        "views": 1875,
         "likes": 478,
         "comments": 0,
-        "age_days": 40.44265594033565,
+        "age_days": 41.42040208025463,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.0221,
+        "score": 1.0718,
         "components": {
           "retention": null,
-          "pace": 1.030951637310183,
+          "pace": 1.100559636893943,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -14458,16 +14458,16 @@
         "views": 459,
         "likes": 56,
         "comments": 1,
-        "age_days": 39.42868705311343,
+        "age_days": 40.40643341422454,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4699,
+        "score": 0.482,
         "components": {
           "retention": null,
-          "pace": 0.25783777807550545,
+          "pace": 0.27485602565333833,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -14588,16 +14588,16 @@
         "views": 487,
         "likes": 78,
         "comments": 2,
-        "age_days": 38.6247295428125,
+        "age_days": 39.60247608313658,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4852,
+        "score": 0.4983,
         "components": {
           "retention": null,
-          "pace": 0.2793081353411054,
+          "pace": 0.29759588526874964,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -14699,16 +14699,16 @@
         "views": 1192,
         "likes": 115,
         "comments": 2,
-        "age_days": 37.753746649328704,
+        "age_days": 38.731493561111115,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.7866,
+        "score": 0.8192,
         "components": {
           "retention": null,
-          "pace": 0.7012383011334674,
+          "pace": 0.7468367050384405,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -14811,16 +14811,16 @@
         "views": 974,
         "likes": 103,
         "comments": 2,
-        "age_days": 36.743863274930554,
+        "age_days": 37.72161053732639,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.706,
+        "score": 0.733,
         "components": {
           "retention": null,
-          "pace": 0.5884049888879952,
+          "pace": 0.6262069077049021,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -14905,16 +14905,16 @@
         "views": 845,
         "likes": 96,
         "comments": 0,
-        "age_days": 36.37851690568287,
+        "age_days": 37.3562644116088,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.6539,
+        "score": 0.6774,
         "components": {
           "retention": null,
-          "pace": 0.5154230627778494,
+          "pace": 0.548380224689408,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -15040,16 +15040,16 @@
         "views": 1330,
         "likes": 243,
         "comments": 1,
-        "age_days": 35.73204783829861,
+        "age_days": 36.70979542688657,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.8768,
+        "score": 0.9144,
         "components": {
           "retention": null,
-          "pace": 0.8275673880598416,
+          "pace": 0.880163697335238,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -15140,16 +15140,16 @@
         "views": 1107,
         "likes": 176,
         "comments": 1,
-        "age_days": 35.39262736905092,
+        "age_days": 36.370375413472225,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.7821,
+        "score": 0.8135,
         "components": {
           "retention": null,
-          "pace": 0.6949543210325069,
+          "pace": 0.7389011833611531,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -15269,16 +15269,16 @@
         "views": 1249,
         "likes": 174,
         "comments": 1,
-        "age_days": 34.40269771018519,
+        "age_days": 35.38044591194444,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.8624,
+        "score": 0.8984,
         "components": {
           "retention": null,
-          "pace": 0.8073091462121962,
+          "pace": 0.8577283520036082,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -15387,16 +15387,16 @@
         "views": 32,
         "likes": 6,
         "comments": 0,
-        "age_days": 33.79965449482639,
+        "age_days": 34.777402923912035,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3007,
+        "score": 0.3016,
         "components": {
           "retention": null,
-          "pace": 0.020955278850303793,
+          "pace": 0.022247244562745957,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -15511,16 +15511,16 @@
         "views": 607,
         "likes": 100,
         "comments": 1,
-        "age_days": 33.426264949444445,
+        "age_days": 34.404012988680556,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.5735,
+        "score": 0.5912,
         "components": {
           "retention": null,
-          "pace": 0.402873072444717,
+          "pace": 0.4276309350476183,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -15634,16 +15634,16 @@
         "views": 1265,
         "likes": 200,
         "comments": 3,
-        "age_days": 32.77971484820602,
+        "age_days": 33.75746351061343,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.899,
+        "score": 0.9364,
         "components": {
           "retention": null,
-          "pace": 0.8585937421633121,
+          "pace": 0.9109808475082808,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -15749,19 +15749,19 @@
       },
       "uploaded_at_utc": "2026-11-16T01:43:00Z",
       "metrics": {
-        "views": 1005,
+        "views": 1008,
         "likes": 127,
         "comments": 2,
-        "age_days": 32.41914927466435,
+        "age_days": 33.39689750002315,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.7779,
+        "score": 0.8093,
         "components": {
           "retention": null,
-          "pace": 0.6891102204826914,
+          "pace": 0.7330626949446069,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -15864,16 +15864,16 @@
         "views": 1561,
         "likes": 292,
         "comments": 2,
-        "age_days": 31.649150578310184,
+        "age_days": 32.62689875452546,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.0709,
+        "score": 1.118,
         "components": {
           "retention": null,
-          "pace": 1.09926900932669,
+          "pace": 1.1652067769199297,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -15994,16 +15994,16 @@
         "views": 1320,
         "likes": 229,
         "comments": 0,
-        "age_days": 30.691616533159724,
+        "age_days": 31.669365265891205,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.97,
+        "score": 1.0103,
         "components": {
           "retention": null,
-          "pace": 0.9579387042005922,
+          "pace": 1.0144011205045542,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -16112,16 +16112,16 @@
         "views": 1148,
         "likes": 109,
         "comments": 2,
-        "age_days": 28.367925370671298,
+        "age_days": 29.345674896481484,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.9295,
+        "score": 0.9657,
         "components": {
           "retention": null,
-          "pace": 0.9012308473174125,
+          "pace": 0.9519136612543977,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -16230,16 +16230,16 @@
         "views": 1781,
         "likes": 395,
         "comments": 0,
-        "age_days": 27.71505577130787,
+        "age_days": 28.692805686539355,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.3115,
+        "score": 1.3685,
         "components": {
           "retention": null,
-          "pace": 1.4360516981074019,
+          "pace": 1.5158504543907452,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -16371,16 +16371,16 @@
         "views": 1080,
         "likes": 111,
         "comments": 1,
-        "age_days": 26.76675824121528,
+        "age_days": 27.74450820869213,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.9279,
+        "score": 0.9626,
         "components": {
           "retention": null,
-          "pace": 0.8990158507548078,
+          "pace": 0.9476741886158826,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -16495,16 +16495,16 @@
         "views": 1028,
         "likes": 128,
         "comments": 1,
-        "age_days": 26.409189709108798,
+        "age_days": 27.386940340567133,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.9052,
+        "score": 0.9384,
         "components": {
           "retention": null,
-          "pace": 0.8673263937716006,
+          "pace": 0.9138225655798721,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -16624,16 +16624,16 @@
         "views": 1114,
         "likes": 123,
         "comments": 1,
-        "age_days": 25.745741554409722,
+        "age_days": 26.723492557997687,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.9749,
+        "score": 1.0112,
         "components": {
           "retention": null,
-          "pace": 0.9648771281930585,
+          "pace": 1.0156895098409595,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -16742,16 +16742,16 @@
         "views": 991,
         "likes": 120,
         "comments": 2,
-        "age_days": 25.390626615069444,
+        "age_days": 26.36837830891204,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.9072,
+        "score": 0.9395,
         "components": {
           "retention": null,
-          "pace": 0.8700417895086862,
+          "pace": 0.9153642229697682,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -16836,16 +16836,16 @@
         "views": 1082,
         "likes": 123,
         "comments": 0,
-        "age_days": 23.630431616585646,
+        "age_days": 24.608182426087964,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.0156,
+        "score": 1.0515,
         "components": {
           "retention": null,
-          "pace": 1.0218740277994172,
+          "pace": 1.0721666196947284,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -16971,16 +16971,16 @@
         "views": 879,
         "likes": 90,
         "comments": 0,
-        "age_days": 23.284055350752315,
+        "age_days": 24.261809177141206,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.887,
+        "score": 0.9162,
         "components": {
           "retention": null,
-          "pace": 0.8417965634639057,
+          "pace": 0.8826592545817477,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -17100,16 +17100,16 @@
         "views": 1027,
         "likes": 92,
         "comments": 2,
-        "age_days": 22.656603229027777,
+        "age_days": 23.634356862175927,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.0086,
+        "score": 1.0429,
         "components": {
           "retention": null,
-          "pace": 1.0120583306555113,
+          "pace": 1.060036292336008,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -17229,16 +17229,16 @@
         "views": 1032,
         "likes": 93,
         "comments": 0,
-        "age_days": 21.321546219375,
+        "age_days": 22.2993000100463,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.0582,
+        "score": 1.0927,
         "components": {
           "retention": null,
-          "pace": 1.0814395338518765,
+          "pace": 1.1297725541078623,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -17353,16 +17353,16 @@
         "views": 1096,
         "likes": 131,
         "comments": 0,
-        "age_days": 19.73231105818287,
+        "age_days": 20.710064912662038,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.1733,
+        "score": 1.2097,
         "components": {
           "retention": null,
-          "pace": 1.2426513446845782,
+          "pace": 1.2936290912264325,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -17459,16 +17459,16 @@
         "views": 980,
         "likes": 115,
         "comments": 3,
-        "age_days": 19.36872396125,
+        "age_days": 20.346477877650464,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.094,
+        "score": 1.1264,
         "components": {
           "retention": null,
-          "pace": 1.1316542152424005,
+          "pace": 1.1769890017855813,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -17583,16 +17583,16 @@
         "views": 955,
         "likes": 143,
         "comments": 1,
-        "age_days": 18.707243418819445,
+        "age_days": 19.68499810681713,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.1016,
+        "score": 1.1329,
         "components": {
           "retention": null,
-          "pace": 1.1422782415323394,
+          "pace": 1.1859971623305532,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -17701,16 +17701,16 @@
         "views": 382,
         "likes": 52,
         "comments": 0,
-        "age_days": 17.51712854765046,
+        "age_days": 18.494883536666666,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.633,
+        "score": 0.645,
         "components": {
           "retention": null,
-          "pace": 0.4861555069141724,
+          "pace": 0.5029938749589092,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -17831,16 +17831,16 @@
         "views": 737,
         "likes": 124,
         "comments": 0,
-        "age_days": 17.05467569005787,
+        "age_days": 18.03243090607639,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.976,
+        "score": 0.999,
         "components": {
           "retention": null,
-          "pace": 0.9664504186265825,
+          "pace": 0.9985502741303712,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -17954,16 +17954,16 @@
         "views": 930,
         "likes": 160,
         "comments": 1,
-        "age_days": 16.16013958222222,
+        "age_days": 17.137895334282405,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.2072,
+        "score": 1.235,
         "components": {
           "retention": null,
-          "pace": 1.2901311448581878,
+          "pace": 1.3289982638565256,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -18078,16 +18078,16 @@
         "views": 1104,
         "likes": 164,
         "comments": 2,
-        "age_days": 14.969006260439816,
+        "age_days": 15.94676229392361,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.4701,
+        "score": 1.5002,
         "components": {
           "retention": null,
-          "pace": 1.658087987191227,
+          "pace": 1.7002642017379592,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -18196,16 +18196,16 @@
         "views": 1067,
         "likes": 152,
         "comments": 2,
-        "age_days": 14.59514153212963,
+        "age_days": 15.572897649421297,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.4604,
+        "score": 1.4883,
         "components": {
           "retention": null,
-          "pace": 1.6445875318497831,
+          "pace": 1.6836744177444076,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -18319,16 +18319,16 @@
         "views": 1093,
         "likes": 187,
         "comments": 2,
-        "age_days": 14.026751136157408,
+        "age_days": 15.004507389398148,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.5396,
+        "score": 1.5661,
         "components": {
           "retention": null,
-          "pace": 1.755432420409951,
+          "pace": 1.7924721910395094,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -18436,16 +18436,16 @@
         "views": 1076,
         "likes": 193,
         "comments": 1,
-        "age_days": 13.697677911423611,
+        "age_days": 14.675435126979167,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.5509,
+        "score": 1.5755,
         "components": {
           "retention": null,
-          "pace": 1.7712178923552975,
+          "pace": 1.8056530231976715,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -18548,16 +18548,16 @@
         "views": 75,
         "likes": 16,
         "comments": 0,
-        "age_days": 13.349310754386574,
+        "age_days": 14.327068114004629,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3753,
+        "score": 0.3769,
         "components": {
           "retention": null,
-          "pace": 0.12546690086737305,
+          "pace": 0.1276669018063859,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -18660,16 +18660,16 @@
         "views": 1205,
         "likes": 211,
         "comments": 1,
-        "age_days": 12.70567742601852,
+        "age_days": 13.683434764386574,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.8182,
+        "score": 1.8397,
         "components": {
           "retention": null,
-          "pace": 2.1455135179872644,
+          "pace": 2.175630520371845,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -18784,16 +18784,16 @@
         "views": 1104,
         "likes": 171,
         "comments": 2,
-        "age_days": 11.70776230545139,
+        "age_days": 12.685519003564814,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.8111,
+        "score": 1.8229,
         "components": {
           "retention": null,
-          "pace": 2.1355566791129528,
+          "pace": 2.152026779946674,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -18896,16 +18896,16 @@
         "views": 86,
         "likes": 18,
         "comments": 1,
-        "age_days": 11.358156648101852,
+        "age_days": 12.335913576840278,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4068,
+        "score": 0.4074,
         "components": {
           "retention": null,
-          "pace": 0.1695234782598967,
+          "pace": 0.17042109213073375,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -19014,16 +19014,16 @@
         "views": 1072,
         "likes": 149,
         "comments": 0,
-        "age_days": 10.496213148090277,
+        "age_days": 11.473970817372686,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.9421,
+        "score": 1.9397,
         "components": {
           "retention": null,
-          "pace": 2.3189697972129752,
+          "pace": 2.3155867458513457,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -19149,16 +19149,16 @@
         "views": 1050,
         "likes": 128,
         "comments": 1,
-        "age_days": 10.177336616296296,
+        "age_days": 11.155094518599537,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.9617,
+        "score": 1.9544,
         "components": {
           "retention": null,
-          "pace": 2.3463697072923444,
+          "pace": 2.3362176061501705,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -19255,16 +19255,16 @@
         "views": 740,
         "likes": 111,
         "comments": 0,
-        "age_days": 9.222847423796296,
+        "age_days": 10.200604793321759,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 1.5867,
+        "score": 1.5692,
         "components": {
           "retention": null,
-          "pace": 1.821447514291124,
+          "pace": 1.7968966757375755,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -19414,16 +19414,16 @@
         "views": 260,
         "likes": 45,
         "comments": 1,
-        "age_days": 7.348554251331018,
+        "age_days": 8.326311937164352,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.8564,
+        "score": 0.8352,
         "components": {
           "retention": null,
-          "pace": 0.7989716094802312,
+          "pace": 0.7692945990552938,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -19514,7 +19514,7 @@
         "views": 1024,
         "likes": 121,
         "comments": 0,
-        "age_days": 7.017918660462963,
+        "age_days": 7.995676816736112,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -19632,16 +19632,16 @@
         "views": 55,
         "likes": 7,
         "comments": 1,
-        "age_days": 6.3518433045717595,
+        "age_days": 7.32960140787037,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.4254,
+        "score": 0.4177,
         "components": {
           "retention": null,
-          "pace": 0.19550231724702805,
+          "pace": 0.18473836902956528,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -19738,7 +19738,7 @@
         "views": 1018,
         "likes": 162,
         "comments": 0,
-        "age_days": 6.002758513009259,
+        "age_days": 6.9805172549421295,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -19846,10 +19846,10 @@
       },
       "uploaded_at_utc": "2026-12-13T02:01:58Z",
       "metrics": {
-        "views": 1050,
+        "views": 1051,
         "likes": 171,
         "comments": 0,
-        "age_days": 5.405849779837963,
+        "age_days": 6.383608609432871,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -19958,19 +19958,19 @@
       },
       "uploaded_at_utc": "2026-12-13T09:31:51Z",
       "metrics": {
-        "views": 14,
+        "views": 17,
         "likes": 1,
         "comments": 0,
-        "age_days": 5.0938020218287035,
+        "age_days": 6.071562180324075,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
       },
       "performance_score": {
-        "score": 0.3305,
+        "score": 0.3353,
         "components": {
           "retention": null,
-          "pace": 0.06264827620721182,
+          "pace": 0.06942089891998535,
           "subscriber": null,
           "engagement": 1.0
         },
@@ -20061,7 +20061,7 @@
         "views": 1014,
         "likes": 73,
         "comments": 0,
-        "age_days": 4.07858305275463,
+        "age_days": 5.0563433121875,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -20170,10 +20170,10 @@
       },
       "uploaded_at_utc": "2026-12-15T07:35:17Z",
       "metrics": {
-        "views": 1053,
+        "views": 1052,
         "likes": 125,
         "comments": 1,
-        "age_days": 3.1746141003587964,
+        "age_days": 4.152374503263888,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -20282,10 +20282,10 @@
       },
       "uploaded_at_utc": "2026-12-15T16:00:25Z",
       "metrics": {
-        "views": 1034,
-        "likes": 145,
+        "views": 1032,
+        "likes": 146,
         "comments": 3,
-        "age_days": 2.823793256666667,
+        "age_days": 3.801554035439815,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -20400,10 +20400,10 @@
       },
       "uploaded_at_utc": "2026-12-16T04:53:23Z",
       "metrics": {
-        "views": 1021,
-        "likes": 222,
+        "views": 1032,
+        "likes": 221,
         "comments": 1,
-        "age_days": 2.287092747060185,
+        "age_days": 3.2648536103356482,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -20524,10 +20524,10 @@
       },
       "uploaded_at_utc": "2026-12-16T09:50:09Z",
       "metrics": {
-        "views": 1064,
-        "likes": 166,
+        "views": 1066,
+        "likes": 167,
         "comments": 2,
-        "age_days": 2.0808783014814813,
+        "age_days": 3.058639271354167,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -20635,10 +20635,10 @@
       },
       "uploaded_at_utc": "2026-12-16T19:58:49Z",
       "metrics": {
-        "views": 999,
-        "likes": 236,
+        "views": 1021,
+        "likes": 241,
         "comments": 4,
-        "age_days": 1.6580204062384258,
+        "age_days": 2.6357815544560186,
         "average_view_duration": null,
         "average_percentage_viewed": null,
         "subscribers_gained": null
@@ -20751,7 +20751,29 @@
         "facebook_video_id": "2172515960298169",
         "instagram_media_id": "18132926581866474"
       },
-      "uploaded_at_utc": "2026-12-17T16:36:02Z"
+      "uploaded_at_utc": "2026-12-17T16:36:02Z",
+      "metrics": {
+        "views": 1328,
+        "likes": 137,
+        "comments": 0,
+        "age_days": 1.7769053247106483,
+        "average_view_duration": null,
+        "average_percentage_viewed": null,
+        "subscribers_gained": null
+      },
+      "performance_score": {
+        "score": 2.4286,
+        "components": {
+          "retention": null,
+          "pace": 3.0,
+          "subscriber": null,
+          "engagement": 1.0
+        },
+        "missing_metrics": [
+          "average_percentage_viewed",
+          "subscribers_gained"
+        ]
+      }
     },
     "2498badc1fd4004f51bce9b9629e9f6d52ccd7153af7d874fc2c4c81e87ba457": {
       "title": "Surah Aali-Imran 3:174-175 | Quran",
@@ -20853,7 +20875,29 @@
         "facebook_video_id": "1170348195893480",
         "instagram_media_id": "18123483443077756"
       },
-      "uploaded_at_utc": "2026-12-18T01:16:36Z"
+      "uploaded_at_utc": "2026-12-18T01:16:36Z",
+      "metrics": {
+        "views": 981,
+        "likes": 161,
+        "comments": 0,
+        "age_days": 1.4152858452430557,
+        "average_view_duration": null,
+        "average_percentage_viewed": null,
+        "subscribers_gained": null
+      },
+      "performance_score": {
+        "score": 2.4286,
+        "components": {
+          "retention": null,
+          "pace": 3.0,
+          "subscriber": null,
+          "engagement": 1.0
+        },
+        "missing_metrics": [
+          "average_percentage_viewed",
+          "subscribers_gained"
+        ]
+      }
     },
     "5d9729261bdd46291a37af054e8d709ab3ea9bc9d63ac71d93efa34cb14c21cc": {
       "title": "Surah Aali-Imran 3:176-177 | Quran",
@@ -21026,249 +21070,249 @@
   "template_stats": {
     "reflection": {
       "TEMPLATE_10_CINEMATIC_NATURE": {
-        "count": 240,
-        "avg_score": 0.7360829166666666
+        "count": 243,
+        "avg_score": 0.7339465020576132
       },
       "TEMPLATE_01_COSMIC": {
-        "count": 231,
-        "avg_score": 0.5835458874458872
+        "count": 234,
+        "avg_score": 0.5846145299145297
       },
       "TEMPLATE_08_CLOUDS": {
-        "count": 771,
-        "avg_score": 0.6953243839169913
+        "count": 780,
+        "avg_score": 0.6941369230769234
       },
       "TEMPLATE_04_RAIN": {
-        "count": 677,
-        "avg_score": 0.817889660265879
+        "count": 686,
+        "avg_score": 0.8151946064139942
       },
       "TEMPLATE_07_DEEP_WATER": {
-        "count": 309,
-        "avg_score": 0.5256763754045297
+        "count": 313,
+        "avg_score": 0.5243520766773153
       },
       "TEMPLATE_06_ISLAMIC_ARCHITECTURE": {
-        "count": 413,
-        "avg_score": 0.6317995157384978
+        "count": 420,
+        "avg_score": 0.6311919047619039
       },
       "TEMPLATE_05_DESERT_NIGHT": {
-        "count": 81,
-        "avg_score": 0.7819580246913583
+        "count": 82,
+        "avg_score": 0.7793146341463417
       },
       "TEMPLATE_03_LIGHT_BREAKING": {
-        "count": 870,
-        "avg_score": 1.083604367816093
+        "count": 886,
+        "avg_score": 1.0759051918735896
       },
       "TEMPLATE_09_ABSTRACT_ATMOSPHERE": {
-        "count": 256,
-        "avg_score": 1.5119574218750005
+        "count": 266,
+        "avg_score": 1.4998789473684213
       }
     },
     "creation": {
       "TEMPLATE_08_CLOUDS": {
-        "count": 228,
-        "avg_score": 0.6637592105263163
+        "count": 231,
+        "avg_score": 0.6626307359307364
       },
       "TEMPLATE_10_CINEMATIC_NATURE": {
-        "count": 63,
-        "avg_score": 1.3642603174603174
+        "count": 66,
+        "avg_score": 1.3354212121212121
       }
     },
     "mercy": {
       "TEMPLATE_08_CLOUDS": {
-        "count": 468,
-        "avg_score": 0.6224598290598291
+        "count": 473,
+        "avg_score": 0.6211799154334038
       },
       "TEMPLATE_04_RAIN": {
-        "count": 64,
-        "avg_score": 1.4295546874999994
+        "count": 65,
+        "avg_score": 1.421518461538461
       },
       "TEMPLATE_03_LIGHT_BREAKING": {
-        "count": 160,
-        "avg_score": 1.5692193749999988
+        "count": 166,
+        "avg_score": 1.5581879518072275
       },
       "TEMPLATE_07_DEEP_WATER": {
-        "count": 53,
-        "avg_score": 1.1748377358490567
+        "count": 54,
+        "avg_score": 1.1657407407407407
       },
       "TEMPLATE_06_ISLAMIC_ARCHITECTURE": {
-        "count": 7,
+        "count": 8,
         "avg_score": 2.4286
       },
       "TEMPLATE_09_ABSTRACT_ATMOSPHERE": {
-        "count": 6,
+        "count": 7,
         "avg_score": 2.4286
       }
     },
     "warning": {
       "TEMPLATE_01_COSMIC": {
-        "count": 136,
-        "avg_score": 0.7989448529411767
+        "count": 138,
+        "avg_score": 0.79768115942029
       },
       "TEMPLATE_03_LIGHT_BREAKING": {
-        "count": 189,
-        "avg_score": 0.7524719576719577
+        "count": 192,
+        "avg_score": 0.7488166666666669
       },
       "TEMPLATE_07_DEEP_WATER": {
-        "count": 268,
-        "avg_score": 0.825500746268657
+        "count": 271,
+        "avg_score": 0.8234509225092254
       },
       "TEMPLATE_02_MOONLIGHT": {
-        "count": 145,
-        "avg_score": 0.9784165517241382
+        "count": 147,
+        "avg_score": 0.9742387755102044
       },
       "TEMPLATE_10_CINEMATIC_NATURE": {
-        "count": 731,
-        "avg_score": 1.1240139534883697
+        "count": 745,
+        "avg_score": 1.116788322147648
       },
       "TEMPLATE_06_ISLAMIC_ARCHITECTURE": {
-        "count": 184,
-        "avg_score": 0.8335934782608695
+        "count": 187,
+        "avg_score": 0.8295470588235293
       },
       "TEMPLATE_04_RAIN": {
-        "count": 22,
-        "avg_score": 1.6654454545454547
+        "count": 23,
+        "avg_score": 1.6328695652173915
       },
       "TEMPLATE_05_DESERT_NIGHT": {
-        "count": 49,
-        "avg_score": 1.9112081632653062
+        "count": 53,
+        "avg_score": 1.8617886792452831
       }
     },
     "repentance": {
       "TEMPLATE_07_DEEP_WATER": {
-        "count": 103,
-        "avg_score": 1.029679611650485
+        "count": 104,
+        "avg_score": 1.0282701923076918
       },
       "TEMPLATE_01_COSMIC": {
-        "count": 102,
-        "avg_score": 0.6609656862745104
+        "count": 103,
+        "avg_score": 0.6601592233009713
       },
       "TEMPLATE_08_CLOUDS": {
-        "count": 343,
-        "avg_score": 1.1151749271137021
+        "count": 349,
+        "avg_score": 1.111254727793696
       },
       "TEMPLATE_02_MOONLIGHT": {
-        "count": 93,
-        "avg_score": 0.6179096774193553
+        "count": 94,
+        "avg_score": 0.6165489361702132
       },
       "TEMPLATE_03_LIGHT_BREAKING": {
-        "count": 89,
-        "avg_score": 0.6582123595505617
+        "count": 90,
+        "avg_score": 0.6564377777777777
       },
       "TEMPLATE_06_ISLAMIC_ARCHITECTURE": {
-        "count": 68,
-        "avg_score": 0.9653191176470586
+        "count": 70,
+        "avg_score": 0.9807057142857141
       }
     },
     "gratitude": {
       "TEMPLATE_10_CINEMATIC_NATURE": {
-        "count": 254,
-        "avg_score": 1.0261992125984243
+        "count": 261,
+        "avg_score": 1.0364555555555548
       }
     },
     "akhirah": {
       "TEMPLATE_06_ISLAMIC_ARCHITECTURE": {
-        "count": 233,
-        "avg_score": 1.0420648068669522
+        "count": 239,
+        "avg_score": 1.036787866108786
       }
     },
     "hardship": {
       "TEMPLATE_03_LIGHT_BREAKING": {
-        "count": 211,
-        "avg_score": 0.9767895734597157
+        "count": 214,
+        "avg_score": 0.9731032710280375
       },
       "TEMPLATE_10_CINEMATIC_NATURE": {
-        "count": 95,
-        "avg_score": 0.6760926315789473
+        "count": 96,
+        "avg_score": 0.6747291666666665
       }
     },
     "peace": {
       "TEMPLATE_07_DEEP_WATER": {
-        "count": 93,
-        "avg_score": 0.37521290322580647
+        "count": 94,
+        "avg_score": 0.37485851063829795
       },
       "TEMPLATE_03_LIGHT_BREAKING": {
-        "count": 226,
-        "avg_score": 0.7193672566371682
+        "count": 229,
+        "avg_score": 0.7165532751091703
       },
       "TEMPLATE_06_ISLAMIC_ARCHITECTURE": {
-        "count": 69,
-        "avg_score": 0.9393608695652171
+        "count": 70,
+        "avg_score": 0.9346699999999999
       }
     },
     "awe": {
       "TEMPLATE_06_ISLAMIC_ARCHITECTURE": {
-        "count": 82,
-        "avg_score": 0.3685597560975609
+        "count": 83,
+        "avg_score": 0.3681722891566265
       }
     },
     "patience": {
       "TEMPLATE_06_ISLAMIC_ARCHITECTURE": {
-        "count": 159,
-        "avg_score": 0.9268767295597478
+        "count": 162,
+        "avg_score": 0.9235179012345671
       }
     },
     "trust": {
       "TEMPLATE_02_MOONLIGHT": {
-        "count": 182,
-        "avg_score": 0.9983054945054943
+        "count": 185,
+        "avg_score": 0.9923475675675674
       },
       "TEMPLATE_05_DESERT_NIGHT": {
-        "count": 17,
-        "avg_score": 1.2512176470588237
+        "count": 19,
+        "avg_score": 1.2812789473684212
       }
     },
     "night": {
       "TEMPLATE_07_DEEP_WATER": {
-        "count": 226,
-        "avg_score": 0.8964030973451322
+        "count": 230,
+        "avg_score": 0.8924352173913038
       }
     },
     "hope": {
       "TEMPLATE_05_DESERT_NIGHT": {
-        "count": 113,
-        "avg_score": 1.2129486725663727
+        "count": 118,
+        "avg_score": 1.2196271186440688
       },
       "TEMPLATE_03_LIGHT_BREAKING": {
-        "count": 148,
-        "avg_score": 0.8582162162162167
+        "count": 150,
+        "avg_score": 0.8545933333333339
       },
       "TEMPLATE_06_ISLAMIC_ARCHITECTURE": {
-        "count": 74,
-        "avg_score": 0.8407932432432432
+        "count": 75,
+        "avg_score": 0.8371093333333334
       }
     },
     "protection": {
       "TEMPLATE_08_CLOUDS": {
-        "count": 67,
+        "count": 68,
         "avg_score": 0.0
       },
       "TEMPLATE_01_COSMIC": {
-        "count": 4,
+        "count": 5,
         "avg_score": 2.4286
       }
     },
     "forgiveness": {
       "TEMPLATE_01_COSMIC": {
-        "count": 66,
-        "avg_score": 0.9267924242424241
+        "count": 67,
+        "avg_score": 0.9218388059701492
       }
     }
   },
   "duration_stats": {
     "short_18_25": {
-      "count": 109,
-      "avg_score": 0.4708770642201835
+      "count": 110,
+      "avg_score": 0.4706445454545455
     },
     "long_31_33": {
-      "count": 3304,
-      "avg_score": 1.1009438861985523
+      "count": 3389,
+      "avg_score": 1.098350634405436
     },
     "short_25_28": {
-      "count": 1945,
-      "avg_score": 0.7961936246786632
+      "count": 1971,
+      "avg_score": 0.7951767630644344
     },
     "medium_28_31": {
-      "count": 4380,
-      "avg_score": 0.7805251826484031
+      "count": 4441,
+      "avg_score": 0.7780895293852748
     }
   }
 }
