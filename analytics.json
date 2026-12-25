@@ -22113,6 +22113,102 @@
         "facebook_video_id": "1857446283055444"
       },
       "uploaded_at_utc": "2026-12-24T17:18:06Z"
+    },
+    "6b679d952d3cf5a01a3161c9ff1a5d195a73bcdd8997106748b992cab457e269": {
+      "title": "Surah Aali-Imran 3:192-193 | Quran",
+      "surah": "Aali-Imran",
+      "surah_num": 3,
+      "first_ayah": 192,
+      "last_ayah": 193,
+      "duration": 27.705813,
+      "duration_bucket": "long_31_33",
+      "video_file": "output_video.mp4",
+      "video_hash": "6b679d952d3cf5a01a3161c9ff1a5d195a73bcdd8997106748b992cab457e269",
+      "visual_template": "TEMPLATE_05_DESERT_NIGHT",
+      "visual_mood": "warning",
+      "visual_category": "desert",
+      "motion_styles": [
+        "static",
+        "pull_out",
+        "drift_diagonal",
+        "drift_diagonal",
+        "static",
+        "drift_diagonal",
+        "drift_diagonal",
+        "drift_diagonal",
+        "drift_diagonal"
+      ],
+      "transition_style": "fade",
+      "color_grade": "desert_warmth",
+      "intro_enabled": false,
+      "intro_duration": 0.0,
+      "render_width": 1440,
+      "render_height": 2560,
+      "render_resolution": "2K",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_codec": "aac",
+      "source_clips": [
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        },
+        {
+          "source_width": 2160,
+          "source_height": 3840,
+          "source_quality_tier": "2160p"
+        }
+      ],
+      "source_clips_native_2k_or_better": "9/9",
+      "upload_time_utc": "2026-12-25T02:09:35Z",
+      "analytics": {
+        "youtube_video_id": null,
+        "views": null,
+        "likes": null,
+        "comments": null,
+        "subscribers_gained": null,
+        "average_view_duration": null,
+        "average_percentage_viewed": null,
+        "performance_score": null,
+        "note": "Filled in later by analytics_ingest.py once the platform API has data for this video."
+      },
+      "recorded_at_utc": "2026-12-25T02:09:35Z"
     }
   },
   "template_stats": {
